@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ChurchDesk</string>
+    <string name="app_subtitle">Offline Church Administration</string>
+    <string name="local_only_notice">All accounts, records, and backups are stored locally on this device only.</string>
+</resources>
